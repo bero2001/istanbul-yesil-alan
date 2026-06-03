@@ -10,7 +10,7 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  
+
   <div id="mode-panel">
     <label class="switch">
       <input type="checkbox" id="simToggle">
@@ -19,8 +19,15 @@
     <span id="mode-text">Current State</span>
   </div>
 
+  <!-- kirletici seçici (sadece simülasyon modunda görünür) -->
+  <div id="kirletici-panel" style="display:none;">
+    <strong>Pollutant</strong>
+    <label><input type="radio" name="kirletici" value="pm10" checked> PM10</label>
+    <label><input type="radio" name="kirletici" value="no2"> NO₂</label>
+  </div>
+
   <div id="map"></div>
-  
+
   <div id="legends-container">
     <div id="legend-green" class="legend-box">
       <h4>Green Area (Per Capita)</h4>
@@ -30,16 +37,25 @@
       <div><span style="background:#006400"></span> 10+ m²</div>
     </div>
 
-    <div id="legend-pm25" class="legend-box" style="display: none;">
-      <h4>WHO Air Quality (PM2.5)</h4>
-      <div><span style="background:#2ecc71"></span> 0 - 5 (Good)</div>
-      <div><span style="background:#f1c40f"></span> 5 - 8 (Moderate)</div>
-      <div><span style="background:#e67e22"></span> 8 - 10 (Poor)</div>
-      <div><span style="background:#e74c3c"></span> 10+ (Hazardous)</div>
+    <!-- PM10 legend (WHO 2021 yıllık referanslı) -->
+    <div id="legend-pm10" class="legend-box" style="display: none;">
+      <h4>PM10 (µg/m³, annual)</h4>
+      <div><span style="background:#2ecc71"></span> 0 - 20 (Good)</div>
+      <div><span style="background:#f1c40f"></span> 20 - 30 (Moderate)</div>
+      <div><span style="background:#e67e22"></span> 30 - 45 (Poor)</div>
+      <div><span style="background:#e74c3c"></span> 45+ (Very Poor)</div>
+    </div>
+
+    <!-- NO2 legend -->
+    <div id="legend-no2" class="legend-box" style="display: none;">
+      <h4>NO₂ (µg/m³, annual)</h4>
+      <div><span style="background:#2ecc71"></span> 0 - 10 (Good)</div>
+      <div><span style="background:#f1c40f"></span> 10 - 20 (Moderate)</div>
+      <div><span style="background:#e67e22"></span> 20 - 30 (Poor)</div>
+      <div><span style="background:#e74c3c"></span> 30+ (Very Poor)</div>
     </div>
   </div>
 
-  <!-- YENİ: Grafik Kapatma Butonu Eklendi -->
   <div id="barChartContainer">
     <button id="closeChartBtn" class="close-btn">&times;</button>
     <canvas id="barChart"></canvas>

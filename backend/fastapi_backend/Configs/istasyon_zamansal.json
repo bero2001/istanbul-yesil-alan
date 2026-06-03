@@ -1,0 +1,982 @@
+[
+  {
+    "id": "6b7a9840-1e13-4045-a79d-0f881c4852ad",
+    "ad": "Maslak",
+    "location": "POINT (29.024512004171349 41.100072371412381)",
+    "olcumler": {
+      "pm10": {
+        "yillik_ort": 30.53,
+        "kis_ort": 31.43,
+        "gecerli_saat": 41055,
+        "tamlik": 0.936,
+        "olculuyor": true
+      },
+      "no2": {
+        "yillik_ort": 22.67,
+        "kis_ort": 26.65,
+        "gecerli_saat": 25573,
+        "tamlik": 0.583,
+        "olculuyor": true
+      },
+      "so2": {
+        "yillik_ort": 3.3,
+        "kis_ort": 3.59,
+        "gecerli_saat": 42365,
+        "tamlik": 0.966,
+        "olculuyor": true
+      },
+      "o3": {
+        "yillik_ort": 28.35,
+        "kis_ort": 19.52,
+        "gecerli_saat": 42020,
+        "tamlik": 0.958,
+        "olculuyor": true
+      }
+    }
+  },
+  {
+    "id": "914b525e-f275-41e1-b45b-118ada8f08c3",
+    "ad": "Esenler",
+    "location": "POINT (28.888071049660041 41.036871407562813)",
+    "olcumler": {
+      "pm10": {
+        "yillik_ort": 34.67,
+        "kis_ort": 35.52,
+        "gecerli_saat": 43167,
+        "tamlik": 0.984,
+        "olculuyor": true
+      },
+      "no2": {
+        "yillik_ort": 46.66,
+        "kis_ort": 50.87,
+        "gecerli_saat": 41956,
+        "tamlik": 0.957,
+        "olculuyor": true
+      },
+      "so2": {
+        "yillik_ort": 3.47,
+        "kis_ort": 4.19,
+        "gecerli_saat": 36267,
+        "tamlik": 0.827,
+        "olculuyor": true
+      },
+      "o3": {
+        "yillik_ort": 29.72,
+        "kis_ort": 19.02,
+        "gecerli_saat": 9422,
+        "tamlik": 0.215,
+        "olculuyor": true
+      }
+    }
+  },
+  {
+    "id": "6929a9ca-977d-4cb3-b1b5-26b95f4d4515",
+    "ad": "Yenibosna",
+    "location": "POINT (28.82703188207584 40.997387017164129)",
+    "olcumler": {
+      "pm10": {
+        "yillik_ort": 36.55,
+        "kis_ort": 33.44,
+        "gecerli_saat": 42803,
+        "tamlik": 0.976,
+        "olculuyor": true
+      },
+      "no2": {
+        "yillik_ort": 45.44,
+        "kis_ort": 53.3,
+        "gecerli_saat": 43034,
+        "tamlik": 0.981,
+        "olculuyor": true
+      },
+      "so2": {
+        "yillik_ort": 2.69,
+        "kis_ort": 3.26,
+        "gecerli_saat": 43161,
+        "tamlik": 0.984,
+        "olculuyor": true
+      },
+      "o3": {
+        "yillik_ort": null,
+        "kis_ort": null,
+        "gecerli_saat": 0,
+        "tamlik": 0.0,
+        "olculuyor": false
+      }
+    }
+  },
+  {
+    "id": "41f90c1f-570d-46cd-9beb-493d9162639a",
+    "ad": "Beylikdüzü",
+    "location": "POINT (28.612769803421966 40.971651116893213)",
+    "olcumler": {
+      "pm10": {
+        "yillik_ort": 33.16,
+        "kis_ort": 29.33,
+        "gecerli_saat": 19308,
+        "tamlik": 0.44,
+        "olculuyor": true
+      },
+      "no2": {
+        "yillik_ort": 22.88,
+        "kis_ort": 26.7,
+        "gecerli_saat": 19135,
+        "tamlik": 0.436,
+        "olculuyor": true
+      },
+      "so2": {
+        "yillik_ort": null,
+        "kis_ort": null,
+        "gecerli_saat": 0,
+        "tamlik": 0.0,
+        "olculuyor": false
+      },
+      "o3": {
+        "yillik_ort": 40.67,
+        "kis_ort": 22.6,
+        "gecerli_saat": 20905,
+        "tamlik": 0.477,
+        "olculuyor": true
+      }
+    }
+  },
+  {
+    "id": "377e1216-bcc7-42c0-aad8-4d5b3d602b78",
+    "ad": "Ümraniye 1",
+    "location": "POINT (29.161812932369855 41.0126908139832)",
+    "olcumler": {
+      "pm10": {
+        "yillik_ort": 36.7,
+        "kis_ort": 37.09,
+        "gecerli_saat": 40642,
+        "tamlik": 0.927,
+        "olculuyor": true
+      },
+      "no2": {
+        "yillik_ort": 29.83,
+        "kis_ort": 35.35,
+        "gecerli_saat": 32228,
+        "tamlik": 0.735,
+        "olculuyor": true
+      },
+      "so2": {
+        "yillik_ort": 3.64,
+        "kis_ort": 3.82,
+        "gecerli_saat": 38798,
+        "tamlik": 0.885,
+        "olculuyor": true
+      },
+      "o3": {
+        "yillik_ort": 27.84,
+        "kis_ort": 23.56,
+        "gecerli_saat": 38261,
+        "tamlik": 0.873,
+        "olculuyor": true
+      }
+    }
+  },
+  {
+    "id": "cb4cd1c2-b55b-484f-ac7a-505369405d00",
+    "ad": "Aksaray",
+    "location": "POINT (28.953951591074674 41.014416544618882)",
+    "olcumler": {
+      "pm10": {
+        "yillik_ort": 41.49,
+        "kis_ort": 41.77,
+        "gecerli_saat": 42953,
+        "tamlik": 0.98,
+        "olculuyor": true
+      },
+      "no2": {
+        "yillik_ort": 78.41,
+        "kis_ort": 72.53,
+        "gecerli_saat": 42108,
+        "tamlik": 0.96,
+        "olculuyor": true
+      },
+      "so2": {
+        "yillik_ort": 3.61,
+        "kis_ort": 3.62,
+        "gecerli_saat": 42662,
+        "tamlik": 0.973,
+        "olculuyor": true
+      },
+      "o3": {
+        "yillik_ort": 15.83,
+        "kis_ort": 11.02,
+        "gecerli_saat": 43109,
+        "tamlik": 0.983,
+        "olculuyor": true
+      }
+    }
+  },
+  {
+    "id": "8c4004c6-3526-49fd-82d6-6be1c5b55ce6",
+    "ad": "Mobil",
+    "location": "POINT (28.94542389771528 41.05794468638959)",
+    "olcumler": {
+      "pm10": {
+        "yillik_ort": 56.91,
+        "kis_ort": 56.97,
+        "gecerli_saat": 22966,
+        "tamlik": 0.524,
+        "olculuyor": true
+      },
+      "no2": {
+        "yillik_ort": 55.0,
+        "kis_ort": 74.01,
+        "gecerli_saat": 20550,
+        "tamlik": 0.469,
+        "olculuyor": true
+      },
+      "so2": {
+        "yillik_ort": 6.46,
+        "kis_ort": 6.59,
+        "gecerli_saat": 21666,
+        "tamlik": 0.494,
+        "olculuyor": true
+      },
+      "o3": {
+        "yillik_ort": 28.66,
+        "kis_ort": 19.68,
+        "gecerli_saat": 25446,
+        "tamlik": 0.58,
+        "olculuyor": true
+      }
+    }
+  },
+  {
+    "id": "179cd958-11aa-4e7a-8fa4-6eb2c852c2f6",
+    "ad": "Beşiktaş",
+    "location": "POINT (29.009400707960992 41.05201253987974)",
+    "olcumler": {
+      "pm10": {
+        "yillik_ort": 32.52,
+        "kis_ort": 36.14,
+        "gecerli_saat": 42707,
+        "tamlik": 0.974,
+        "olculuyor": true
+      },
+      "no2": {
+        "yillik_ort": 48.29,
+        "kis_ort": 49.38,
+        "gecerli_saat": 41694,
+        "tamlik": 0.951,
+        "olculuyor": true
+      },
+      "so2": {
+        "yillik_ort": 3.51,
+        "kis_ort": 3.58,
+        "gecerli_saat": 43277,
+        "tamlik": 0.987,
+        "olculuyor": true
+      },
+      "o3": {
+        "yillik_ort": 20.09,
+        "kis_ort": 14.98,
+        "gecerli_saat": 40665,
+        "tamlik": 0.927,
+        "olculuyor": true
+      }
+    }
+  },
+  {
+    "id": "ecafeb15-905e-4257-a25a-72accf287e2a",
+    "ad": "Kadıköy",
+    "location": "POINT (29.033376300740208 40.990816663897334)",
+    "olcumler": {
+      "pm10": {
+        "yillik_ort": 32.98,
+        "kis_ort": 36.25,
+        "gecerli_saat": 43061,
+        "tamlik": 0.982,
+        "olculuyor": true
+      },
+      "no2": {
+        "yillik_ort": 43.24,
+        "kis_ort": 46.02,
+        "gecerli_saat": 37054,
+        "tamlik": 0.845,
+        "olculuyor": true
+      },
+      "so2": {
+        "yillik_ort": 3.58,
+        "kis_ort": 3.81,
+        "gecerli_saat": 42669,
+        "tamlik": 0.973,
+        "olculuyor": true
+      },
+      "o3": {
+        "yillik_ort": 25.75,
+        "kis_ort": 20.17,
+        "gecerli_saat": 40259,
+        "tamlik": 0.918,
+        "olculuyor": true
+      }
+    }
+  },
+  {
+    "id": "593780cc-69d7-417c-8089-8672c509bc0b",
+    "ad": "Sultangazi 1",
+    "location": "POINT (28.894342593837269 41.109144231314389)",
+    "olcumler": {
+      "pm10": {
+        "yillik_ort": 50.53,
+        "kis_ort": 40.02,
+        "gecerli_saat": 36883,
+        "tamlik": 0.841,
+        "olculuyor": true
+      },
+      "no2": {
+        "yillik_ort": null,
+        "kis_ort": null,
+        "gecerli_saat": 0,
+        "tamlik": 0.0,
+        "olculuyor": false
+      },
+      "so2": {
+        "yillik_ort": null,
+        "kis_ort": null,
+        "gecerli_saat": 0,
+        "tamlik": 0.0,
+        "olculuyor": false
+      },
+      "o3": {
+        "yillik_ort": null,
+        "kis_ort": null,
+        "gecerli_saat": 0,
+        "tamlik": 0.0,
+        "olculuyor": false
+      }
+    }
+  },
+  {
+    "id": "4c41948b-232e-472c-ada9-8f4d575c56ac",
+    "ad": "Avcılar",
+    "location": "POINT (28.730426314650934 40.987270015847)",
+    "olcumler": {
+      "pm10": {
+        "yillik_ort": 27.94,
+        "kis_ort": 26.52,
+        "gecerli_saat": 42495,
+        "tamlik": 0.969,
+        "olculuyor": true
+      },
+      "no2": {
+        "yillik_ort": 33.68,
+        "kis_ort": 37.12,
+        "gecerli_saat": 41099,
+        "tamlik": 0.937,
+        "olculuyor": true
+      },
+      "so2": {
+        "yillik_ort": 2.85,
+        "kis_ort": 2.96,
+        "gecerli_saat": 38749,
+        "tamlik": 0.884,
+        "olculuyor": true
+      },
+      "o3": {
+        "yillik_ort": 34.72,
+        "kis_ort": 25.67,
+        "gecerli_saat": 35575,
+        "tamlik": 0.811,
+        "olculuyor": true
+      }
+    }
+  },
+  {
+    "id": "aa68d3ab-2188-4821-869d-a528b61a05c6",
+    "ad": "Sultangazi 3",
+    "location": "POINT (28.851942029952141 41.114416266151864)",
+    "olcumler": {
+      "pm10": {
+        "yillik_ort": 84.21,
+        "kis_ort": 69.11,
+        "gecerli_saat": 35913,
+        "tamlik": 0.819,
+        "olculuyor": true
+      },
+      "no2": {
+        "yillik_ort": null,
+        "kis_ort": null,
+        "gecerli_saat": 0,
+        "tamlik": 0.0,
+        "olculuyor": false
+      },
+      "so2": {
+        "yillik_ort": null,
+        "kis_ort": null,
+        "gecerli_saat": 0,
+        "tamlik": 0.0,
+        "olculuyor": false
+      },
+      "o3": {
+        "yillik_ort": null,
+        "kis_ort": null,
+        "gecerli_saat": 0,
+        "tamlik": 0.0,
+        "olculuyor": false
+      }
+    }
+  },
+  {
+    "id": "a30101a6-349c-4f0d-b965-a68f2c6781e9",
+    "ad": "Üsküdar 1",
+    "location": "POINT (29.024689534306511 41.014262285219615)",
+    "olcumler": {
+      "pm10": {
+        "yillik_ort": 26.32,
+        "kis_ort": 24.79,
+        "gecerli_saat": 43094,
+        "tamlik": 0.983,
+        "olculuyor": true
+      },
+      "no2": {
+        "yillik_ort": 38.86,
+        "kis_ort": 45.24,
+        "gecerli_saat": 42433,
+        "tamlik": 0.968,
+        "olculuyor": true
+      },
+      "so2": {
+        "yillik_ort": 2.76,
+        "kis_ort": 2.57,
+        "gecerli_saat": 42398,
+        "tamlik": 0.967,
+        "olculuyor": true
+      },
+      "o3": {
+        "yillik_ort": null,
+        "kis_ort": null,
+        "gecerli_saat": 0,
+        "tamlik": 0.0,
+        "olculuyor": false
+      }
+    }
+  },
+  {
+    "id": "06cf354f-c56f-4375-a6c5-bb3d5e7d649e",
+    "ad": "Alibeyköy",
+    "location": "POINT (28.946119414907603 41.057383815140753)",
+    "olcumler": {
+      "pm10": {
+        "yillik_ort": 42.65,
+        "kis_ort": 49.31,
+        "gecerli_saat": 41384,
+        "tamlik": 0.944,
+        "olculuyor": true
+      },
+      "no2": {
+        "yillik_ort": 42.07,
+        "kis_ort": 46.21,
+        "gecerli_saat": 39727,
+        "tamlik": 0.906,
+        "olculuyor": true
+      },
+      "so2": {
+        "yillik_ort": 4.04,
+        "kis_ort": 3.74,
+        "gecerli_saat": 41385,
+        "tamlik": 0.944,
+        "olculuyor": true
+      },
+      "o3": {
+        "yillik_ort": 30.7,
+        "kis_ort": 22.99,
+        "gecerli_saat": 36153,
+        "tamlik": 0.825,
+        "olculuyor": true
+      }
+    }
+  },
+  {
+    "id": "2054f684-6a42-438f-ae03-bb90445e71e6",
+    "ad": "Selimiye",
+    "location": "POINT (29.027002050799894 41.003764972742829)",
+    "olcumler": {
+      "pm10": {
+        "yillik_ort": 36.47,
+        "kis_ort": 34.94,
+        "gecerli_saat": 40181,
+        "tamlik": 0.916,
+        "olculuyor": true
+      },
+      "no2": {
+        "yillik_ort": 38.81,
+        "kis_ort": 41.51,
+        "gecerli_saat": 37921,
+        "tamlik": 0.865,
+        "olculuyor": true
+      },
+      "so2": {
+        "yillik_ort": null,
+        "kis_ort": null,
+        "gecerli_saat": 0,
+        "tamlik": 0.0,
+        "olculuyor": false
+      },
+      "o3": {
+        "yillik_ort": 29.94,
+        "kis_ort": 18.01,
+        "gecerli_saat": 40712,
+        "tamlik": 0.928,
+        "olculuyor": true
+      }
+    }
+  },
+  {
+    "id": "08fa75a5-277b-4562-bf51-be549c9a25a2",
+    "ad": "D-100 ",
+    "location": "POINT (29.070213248336952 40.993366938168037)",
+    "olcumler": {
+      "pm10": {
+        "yillik_ort": 82.66,
+        "kis_ort": 88.73,
+        "gecerli_saat": 38855,
+        "tamlik": 0.886,
+        "olculuyor": true
+      },
+      "no2": {
+        "yillik_ort": 59.04,
+        "kis_ort": 59.53,
+        "gecerli_saat": 35047,
+        "tamlik": 0.799,
+        "olculuyor": true
+      },
+      "so2": {
+        "yillik_ort": null,
+        "kis_ort": null,
+        "gecerli_saat": 0,
+        "tamlik": 0.0,
+        "olculuyor": false
+      },
+      "o3": {
+        "yillik_ort": 23.83,
+        "kis_ort": 18.95,
+        "gecerli_saat": 6246,
+        "tamlik": 0.142,
+        "olculuyor": true
+      }
+    }
+  },
+  {
+    "id": "2f8ab9f0-eb04-4d62-bf67-d165cb015035",
+    "ad": "Kağıthane 1",
+    "location": "POINT (28.970788294140139 41.078506538289247)",
+    "olcumler": {
+      "pm10": {
+        "yillik_ort": 57.08,
+        "kis_ort": 60.16,
+        "gecerli_saat": 38725,
+        "tamlik": 0.883,
+        "olculuyor": true
+      },
+      "no2": {
+        "yillik_ort": 34.56,
+        "kis_ort": 37.88,
+        "gecerli_saat": 37908,
+        "tamlik": 0.865,
+        "olculuyor": true
+      },
+      "so2": {
+        "yillik_ort": 2.74,
+        "kis_ort": 3.01,
+        "gecerli_saat": 38228,
+        "tamlik": 0.872,
+        "olculuyor": true
+      },
+      "o3": {
+        "yillik_ort": 16.06,
+        "kis_ort": 10.78,
+        "gecerli_saat": 36093,
+        "tamlik": 0.823,
+        "olculuyor": true
+      }
+    }
+  },
+  {
+    "id": "61c3752d-2ff9-4d46-bc84-d7f303fa92e0",
+    "ad": "Kandilli 1",
+    "location": "POINT (29.058244796302752 41.062480929188695)",
+    "olcumler": {
+      "pm10": {
+        "yillik_ort": 16.36,
+        "kis_ort": 16.17,
+        "gecerli_saat": 41019,
+        "tamlik": 0.935,
+        "olculuyor": true
+      },
+      "no2": {
+        "yillik_ort": null,
+        "kis_ort": null,
+        "gecerli_saat": 0,
+        "tamlik": 0.0,
+        "olculuyor": false
+      },
+      "so2": {
+        "yillik_ort": null,
+        "kis_ort": null,
+        "gecerli_saat": 0,
+        "tamlik": 0.0,
+        "olculuyor": false
+      },
+      "o3": {
+        "yillik_ort": 15.64,
+        "kis_ort": 7.49,
+        "gecerli_saat": 43736,
+        "tamlik": 0.997,
+        "olculuyor": true
+      }
+    }
+  },
+  {
+    "id": "9e389c7a-45bd-440a-ba2f-db9c60c65a82",
+    "ad": "Kartal",
+    "location": "POINT (29.183055082864392 40.911042608528476)",
+    "olcumler": {
+      "pm10": {
+        "yillik_ort": 43.88,
+        "kis_ort": 37.35,
+        "gecerli_saat": 43010,
+        "tamlik": 0.981,
+        "olculuyor": true
+      },
+      "no2": {
+        "yillik_ort": 41.78,
+        "kis_ort": 51.72,
+        "gecerli_saat": 42195,
+        "tamlik": 0.962,
+        "olculuyor": true
+      },
+      "so2": {
+        "yillik_ort": 3.23,
+        "kis_ort": 3.68,
+        "gecerli_saat": 41090,
+        "tamlik": 0.937,
+        "olculuyor": true
+      },
+      "o3": {
+        "yillik_ort": 36.84,
+        "kis_ort": 22.39,
+        "gecerli_saat": 35781,
+        "tamlik": 0.816,
+        "olculuyor": true
+      }
+    }
+  },
+  {
+    "id": "b9709aaf-454d-4e41-af8c-ddc4302b1014",
+    "ad": "Çatladıkapı",
+    "location": "POINT (28.975120812056016 41.002338925787882)",
+    "olcumler": {
+      "pm10": {
+        "yillik_ort": 28.6,
+        "kis_ort": 28.67,
+        "gecerli_saat": 37766,
+        "tamlik": 0.861,
+        "olculuyor": true
+      },
+      "no2": {
+        "yillik_ort": 43.49,
+        "kis_ort": 43.62,
+        "gecerli_saat": 39166,
+        "tamlik": 0.893,
+        "olculuyor": true
+      },
+      "so2": {
+        "yillik_ort": null,
+        "kis_ort": null,
+        "gecerli_saat": 0,
+        "tamlik": 0.0,
+        "olculuyor": false
+      },
+      "o3": {
+        "yillik_ort": 30.57,
+        "kis_ort": 22.56,
+        "gecerli_saat": 39427,
+        "tamlik": 0.899,
+        "olculuyor": true
+      }
+    }
+  },
+  {
+    "id": "3cb2525d-15e6-48b7-84d2-df139b14e991",
+    "ad": "Sultangazi 2",
+    "location": "POINT (28.874375565063755 41.1077392118589)",
+    "olcumler": {
+      "pm10": {
+        "yillik_ort": 55.67,
+        "kis_ort": 50.68,
+        "gecerli_saat": 36137,
+        "tamlik": 0.824,
+        "olculuyor": true
+      },
+      "no2": {
+        "yillik_ort": null,
+        "kis_ort": null,
+        "gecerli_saat": 0,
+        "tamlik": 0.0,
+        "olculuyor": false
+      },
+      "so2": {
+        "yillik_ort": null,
+        "kis_ort": null,
+        "gecerli_saat": 0,
+        "tamlik": 0.0,
+        "olculuyor": false
+      },
+      "o3": {
+        "yillik_ort": null,
+        "kis_ort": null,
+        "gecerli_saat": 0,
+        "tamlik": 0.0,
+        "olculuyor": false
+      }
+    }
+  },
+  {
+    "id": "870840e9-b4fb-43e2-b4fa-e62d59703c88",
+    "ad": "Bağcılar",
+    "location": "POINT (28.842945678083513 41.032751735325576)",
+    "olcumler": {
+      "pm10": {
+        "yillik_ort": 38.58,
+        "kis_ort": 39.24,
+        "gecerli_saat": 41493,
+        "tamlik": 0.946,
+        "olculuyor": true
+      },
+      "no2": {
+        "yillik_ort": 44.33,
+        "kis_ort": 50.41,
+        "gecerli_saat": 43219,
+        "tamlik": 0.986,
+        "olculuyor": true
+      },
+      "so2": {
+        "yillik_ort": 3.17,
+        "kis_ort": 3.79,
+        "gecerli_saat": 35600,
+        "tamlik": 0.812,
+        "olculuyor": true
+      },
+      "o3": {
+        "yillik_ort": 36.93,
+        "kis_ort": 23.78,
+        "gecerli_saat": 41462,
+        "tamlik": 0.946,
+        "olculuyor": true
+      }
+    }
+  },
+  {
+    "id": "8cff7d4d-a5be-4e74-93ff-e75437639604",
+    "ad": "Kumköy",
+    "location": "POINT (29.038287457779013 41.2504374002923)",
+    "olcumler": {
+      "pm10": {
+        "yillik_ort": 17.76,
+        "kis_ort": 17.82,
+        "gecerli_saat": 41542,
+        "tamlik": 0.947,
+        "olculuyor": true
+      },
+      "no2": {
+        "yillik_ort": 16.3,
+        "kis_ort": 18.77,
+        "gecerli_saat": 35443,
+        "tamlik": 0.808,
+        "olculuyor": true
+      },
+      "so2": {
+        "yillik_ort": null,
+        "kis_ort": null,
+        "gecerli_saat": 0,
+        "tamlik": 0.0,
+        "olculuyor": false
+      },
+      "o3": {
+        "yillik_ort": 34.7,
+        "kis_ort": 25.13,
+        "gecerli_saat": 40132,
+        "tamlik": 0.915,
+        "olculuyor": true
+      }
+    }
+  },
+  {
+    "id": "ed81dc69-345a-479d-8b9b-e82db11b276e",
+    "ad": "Sarıyer",
+    "location": "POINT (29.048490937004679 41.12792564762961)",
+    "olcumler": {
+      "pm10": {
+        "yillik_ort": 21.78,
+        "kis_ort": 20.51,
+        "gecerli_saat": 40505,
+        "tamlik": 0.924,
+        "olculuyor": true
+      },
+      "no2": {
+        "yillik_ort": 23.59,
+        "kis_ort": 26.37,
+        "gecerli_saat": 38846,
+        "tamlik": 0.886,
+        "olculuyor": true
+      },
+      "so2": {
+        "yillik_ort": 3.64,
+        "kis_ort": 3.9,
+        "gecerli_saat": 40713,
+        "tamlik": 0.929,
+        "olculuyor": true
+      },
+      "o3": {
+        "yillik_ort": 37.57,
+        "kis_ort": 28.52,
+        "gecerli_saat": 41278,
+        "tamlik": 0.941,
+        "olculuyor": true
+      }
+    }
+  },
+  {
+    "id": "d6838e88-162e-4394-bd3c-efb9de513ac6",
+    "ad": "Büyükada",
+    "location": "POINT (29.11804667155446 40.852148295713505)",
+    "olcumler": {
+      "pm10": {
+        "yillik_ort": 18.32,
+        "kis_ort": 14.39,
+        "gecerli_saat": 40709,
+        "tamlik": 0.928,
+        "olculuyor": true
+      },
+      "no2": {
+        "yillik_ort": null,
+        "kis_ort": null,
+        "gecerli_saat": 0,
+        "tamlik": 0.0,
+        "olculuyor": false
+      },
+      "so2": {
+        "yillik_ort": null,
+        "kis_ort": null,
+        "gecerli_saat": 0,
+        "tamlik": 0.0,
+        "olculuyor": false
+      },
+      "o3": {
+        "yillik_ort": 15.29,
+        "kis_ort": 8.02,
+        "gecerli_saat": 41133,
+        "tamlik": 0.938,
+        "olculuyor": true
+      }
+    }
+  },
+  {
+    "id": "0f56c66b-4ef0-40f2-a2cb-fbfeca020a94",
+    "ad": "Sancaktepe",
+    "location": "POINT (29.225944793115215 41.003229531728095)",
+    "olcumler": {
+      "pm10": {
+        "yillik_ort": 43.88,
+        "kis_ort": 47.13,
+        "gecerli_saat": 40125,
+        "tamlik": 0.915,
+        "olculuyor": true
+      },
+      "no2": {
+        "yillik_ort": 30.59,
+        "kis_ort": 37.74,
+        "gecerli_saat": 40349,
+        "tamlik": 0.92,
+        "olculuyor": true
+      },
+      "so2": {
+        "yillik_ort": 4.84,
+        "kis_ort": 6.08,
+        "gecerli_saat": 41088,
+        "tamlik": 0.937,
+        "olculuyor": true
+      },
+      "o3": {
+        "yillik_ort": 45.9,
+        "kis_ort": 30.6,
+        "gecerli_saat": 39063,
+        "tamlik": 0.891,
+        "olculuyor": true
+      }
+    }
+  },
+  {
+    "id": "476aac30-cec4-4dc3-b180-fc1522d8a37c",
+    "ad": "Arnavutköy",
+    "location": "POINT (28.707560514819338 41.220920943123048)",
+    "olcumler": {
+      "pm10": {
+        "yillik_ort": 34.83,
+        "kis_ort": 31.39,
+        "gecerli_saat": 41970,
+        "tamlik": 0.957,
+        "olculuyor": true
+      },
+      "no2": {
+        "yillik_ort": 21.05,
+        "kis_ort": 23.26,
+        "gecerli_saat": 42925,
+        "tamlik": 0.979,
+        "olculuyor": true
+      },
+      "so2": {
+        "yillik_ort": 3.78,
+        "kis_ort": 4.95,
+        "gecerli_saat": 42140,
+        "tamlik": 0.961,
+        "olculuyor": true
+      },
+      "o3": {
+        "yillik_ort": 46.39,
+        "kis_ort": 36.59,
+        "gecerli_saat": 37800,
+        "tamlik": 0.862,
+        "olculuyor": true
+      }
+    }
+  },
+  {
+    "id": "30a7a252-f4ea-43f8-a8db-fdea5ca332d3",
+    "ad": "Tuzla",
+    "location": "POINT (29.302621843152615 40.843121743887025)",
+    "olcumler": {
+      "pm10": {
+        "yillik_ort": 44.12,
+        "kis_ort": 46.7,
+        "gecerli_saat": 41620,
+        "tamlik": 0.949,
+        "olculuyor": true
+      },
+      "no2": {
+        "yillik_ort": 42.61,
+        "kis_ort": 46.9,
+        "gecerli_saat": 41409,
+        "tamlik": 0.944,
+        "olculuyor": true
+      },
+      "so2": {
+        "yillik_ort": 5.38,
+        "kis_ort": 5.82,
+        "gecerli_saat": 39621,
+        "tamlik": 0.904,
+        "olculuyor": true
+      },
+      "o3": {
+        "yillik_ort": 27.61,
+        "kis_ort": 18.05,
+        "gecerli_saat": 42041,
+        "tamlik": 0.959,
+        "olculuyor": true
+      }
+    }
+  }
+]

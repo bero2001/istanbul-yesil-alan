@@ -1,22 +1,32 @@
 from pydantic import BaseModel
 from typing import Optional
 
+
 class IlceVerisi(BaseModel):
     """
-    Bir ilçeye ait yeşil alan ve mevcut hava kalitesi verilerini temsil eden model.
-    API yanıtlarında (GET /ilceler/{ilce_adi}) kullanılır.
+    Bir ilçeye ait yeşil alan + ölçülen hava kalitesi (PM10, NO2) verileri.
+    GET /ilceler/{ilce_adi} yanıtında kullanılır.
     """
-    ilce: str                  # İlçe adı
-    yesil_alan_m2: float       # İlçedeki toplam yeşil alan (m²)
-    nufus: int                 # İlçenin nüfusu
-    kisi_basi_m2: float        # Kişi başına düşen yeşil alan (m²)
-    pm25_degeri: Optional[float] = None  # YENİ: Veritabanındaki mevcut PM2.5 değeri
+    ilce: str
+    yesil_alan_m2: float
+    nufus: int
+    kisi_basi_m2: float
+
+    # Ölçülen hava kalitesi (2020–2024 dönem ortalaması, İBB istasyonları)
+    pm10_yillik: Optional[float] = None
+    pm10_kis: Optional[float] = None
+    pm10_istasyon: Optional[str] = None
+    pm10_uzaklik_km: Optional[float] = None
+
+    no2_yillik: Optional[float] = None
+    no2_kis: Optional[float] = None
+    no2_istasyon: Optional[str] = None
+    no2_uzaklik_km: Optional[float] = None
+
 
 class TahminIstegi(BaseModel):
     """
-    Kullanıcının harita üzerinden (slider ile) gönderdiği 
-    yeni senaryo değerlerini temsil eden model.
-    API isteklerinde (POST /api/tahmin-et) kullanılır.
+    Slider ile gönderilen senaryo değerleri. POST /api/tahmin-et isteğinde kullanılır.
     """
     nufus: int
     kisi_basi_m2: float

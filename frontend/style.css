@@ -26,6 +26,24 @@ html, body {
   font-size: 15px;
 }
 
+/* kirletici seçici paneli */
+#kirletici-panel {
+  position: absolute;
+  top: 75px;
+  left: 20px;
+  background: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+}
+#kirletici-panel label { cursor: pointer; font-weight: bold; color: #333; }
+#kirletici-panel input { margin-right: 4px; }
+
 .switch { position: relative; display: inline-block; width: 50px; height: 26px; }
 .switch input { opacity: 0; width: 0; height: 0; }
 .slider-toggle { position: absolute; cursor: pointer; top: 0; left: 0; right: 0; bottom: 0; background-color: #ccc; transition: .4s; }
@@ -82,12 +100,11 @@ input:checked + .slider-toggle:before { transform: translateX(24px); }
   background: white;
   border-radius: 12px;
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
-  padding: 25px 10px 10px 10px; /* Buton için üst boşluk açıldı */
+  padding: 25px 10px 10px 10px;
   display: none;
   z-index: 2;
 }
 
-/* YENİ: Kapatma Butonu Tasarımı */
 .close-btn {
   position: absolute;
   top: 5px;
@@ -126,35 +143,45 @@ input:checked + .slider-toggle:before { transform: translateX(24px); }
 
 .sim-popup { width: 100%; }
 
-.sim-popup h3 { 
-  margin-top: 0; 
-  font-size: 16px; 
-  border-bottom: 1px solid #eee; 
+.sim-popup h3 {
+  margin-top: 0;
+  font-size: 16px;
+  border-bottom: 1px solid #eee;
   padding-bottom: 8px;
 }
 
-.sim-slider-container { 
-  margin-top: 10px; 
-  font-size: 13px; 
-  font-weight: bold; 
-  color: #333; 
+.sim-slider-container {
+  margin-top: 10px;
+  font-size: 13px;
+  font-weight: bold;
+  color: #333;
 }
 
-.sim-slider-container input[type="range"] { 
-  width: 100%; 
-  margin-top: 8px; 
-  cursor: pointer; 
+.sim-slider-container input[type="range"] {
+  width: 100%;
+  margin-top: 8px;
+  cursor: pointer;
 }
 
-.pm25-badge { 
-  display: block; 
-  margin-top: 15px; 
-  padding: 12px; 
-  border-radius: 6px; 
-  text-align: center; 
-  font-size: 15px; 
-  font-weight: bold; 
-  color: white; 
-  background-color: #95a5a6; 
-  transition: background-color 0.3s ease; 
+.pm25-badge {
+  display: block;
+  margin-top: 15px;
+  padding: 10px;
+  border-radius: 6px;
+  text-align: center;
+  color: white;
+  background-color: #95a5a6;
+  transition: background-color 0.3s ease;
+}
+
+/* badge içindeki iki kirletici satırı */
+.badge-line {
+  font-size: 14px;
+  font-weight: bold;
+  opacity: 0.6;
+  padding: 2px 0;
+}
+.badge-line.aktif {
+  opacity: 1;
+  font-size: 16px;
 }
